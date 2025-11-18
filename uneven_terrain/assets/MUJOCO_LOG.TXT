@@ -1,0 +1,18 @@
+Mon Nov 17 00:01:21 2025
+ERROR: could not create window
+
+Mon Nov 17 00:04:15 2025
+ERROR: could not create window
+
+Mon Nov 17 00:08:11 2025
+ERROR: could not create window
+
+Mon Nov 17 00:08:19 2025
+ERROR: could not create window
+
+Mon Nov 17 00:10:39 2025
+ERROR: could not create window
+
+Mon Nov 17 00:26:20 2025
+WARNING: Nan, Inf or huge value in QPOS at DOF 1. The simulation is unstable. Time = 45152.3660.
+
